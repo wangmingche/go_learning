@@ -1,0 +1,58 @@
+﻿公众号,标题,作者,发布日期,链接,文件,正文字数,图片数
+即刻应用,第2讲补充 Transformer三大分支辨析：Encoder-Decoder、BERT、GPT的本质差异与场景边界,李恒,2026-09-11,https://mp.weixin.qq.com/s/K3LQFjn3L9bnMBK__QQbog,即刻应用/2026-09-11_第2讲补充 Transformer三大分支辨析：Encoder-Decoder、BERT、GPT的本质差异与场景边界.md,6358,0
+即刻应用,第2讲补充 Transformer三大分支辨析：Encoder-Decoder、BERT、GPT的本质差异与场景边界,李恒,2026-09-11,https://mp.weixin.qq.com/s/K3LQFjn3L9bnMBK__QQbog,即刻应用/2026-09-11_第2讲补充 Transformer三大分支辨析：Encoder-Decoder、BERT、GPT的本质差异与场景边界.md,6719,0
+即刻应用,第1讲 大模型技术全景：从LLM到多模态，一文搭建你的技术坐标系,李恒,2026-09-09,https://mp.weixin.qq.com/s/5C4vEbxarrAbHcZg3AQVCg,即刻应用/2026-09-09_第1讲 大模型技术全景：从LLM到多模态，一文搭建你的技术坐标系.md,5900,0
+即刻应用,第2讲 Transformer核心原理：一文搞懂大模型的通用计算范式,李恒,2026-09-10,https://mp.weixin.qq.com/s/3o1HTKTtZGD5X2ZIt0X3EA,即刻应用/2026-09-10_第2讲 Transformer核心原理：一文搞懂大模型的通用计算范式.md,6610,6
+即刻应用,第3讲 Scaling Law：大模型规模效应的底层逻辑，为什么“大力出奇迹”是数学必然,李恒,2026-09-12,https://mp.weixin.qq.com/s/lSNaNRU1dbap-UgZkmh1rQ,即刻应用/2026-09-12_第3讲 Scaling Law：大模型规模效应的底层逻辑，为什么“大力出奇迹”是数学必然.md,7154,12
+即刻应用,第4讲 LLM-注意力机制基础：从Self-Attention到多头注意力，拆解大模型的核心搜索能力,李恒,2026-09-13,https://mp.weixin.qq.com/s/no1govpJFir8NxZm2ACUYQ,即刻应用/2026-09-13_第4讲 LLM-注意力机制基础：从Self-Attention到多头注意力，拆解大模型的核心搜索能力.md,6803,12
+即刻应用,第5讲 LLM-MQA与GQA：从多头到分组，KV缓存压缩的架构演进,李恒,2026-09-14,https://mp.weixin.qq.com/s/-VfyCWxmgq-SATPMt7x5vQ,即刻应用/2026-09-14_第5讲 LLM-MQA与GQA：从多头到分组，KV缓存压缩的架构演进.md,4375,2
+即刻应用,第7讲 LLM-TriAttention：三角级数驱动的KV缓存压缩，10倍显存缩减的推理革命,李恒,2026-09-16,https://mp.weixin.qq.com/s/MoJV_i3-KewqupFE56uR1A,即刻应用/2026-09-16_第7讲 LLM-TriAttention：三角级数驱动的KV缓存压缩，10倍显存缩减的推理革命.md,6759,4
+即刻应用,第8讲 LLM-FFN：隐藏在注意力背后的“记忆单元”，大模型70%参数的秘密,李恒,2026-09-17,https://mp.weixin.qq.com/s/guyIhaDG8JXp2RQRiTShHg,即刻应用/2026-09-17_第8讲 LLM-FFN：隐藏在注意力背后的“记忆单元”，大模型70%参数的秘密.md,4939,3
+即刻应用,第9讲 LLM - 激活函数演进史：从ReLU、GELU到SwiGLU，小阀门里的性能博弈,李恒,2026-09-18,https://mp.weixin.qq.com/s/IyYEA2Dp13KzOgviWOqZHQ,即刻应用/2026-09-18_第9讲 LLM - 激活函数演进史：从ReLU、GELU到SwiGLU，小阀门里的性能博弈.md,5595,7
+即刻应用,第6讲 LLM-Flash Attention：注意力计算的工程化革命，算法与硬件结合的经典之作,李恒,2026-09-15,https://mp.weixin.qq.com/s/yBOqqnoRbV8On5NF3sx6wA,即刻应用/2026-09-15_第6讲 LLM-Flash Attention：注意力计算的工程化革命，算法与硬件结合的经典之作.md,5475,1
+即刻应用,第10讲 LLM - 归一化技术：从LayerNorm到RMSNorm，深层大模型的训练稳定器,李恒,2026-09-19,https://mp.weixin.qq.com/s/nNj19hgvIuBiEZyyjUgtyg,即刻应用/2026-09-19_第10讲 LLM - 归一化技术：从LayerNorm到RMSNorm，深层大模型的训练稳定器.md,5849,4
+即刻应用,第11讲 LLM - 残差连接：深层网络的高速通道，Transformer百层堆叠的基石,李恒,2026-09-20,https://mp.weixin.qq.com/s/uNPrM9w1Moz8pXWk63FIJQ,即刻应用/2026-09-20_第11讲 LLM - 残差连接：深层网络的高速通道，Transformer百层堆叠的基石.md,5679,7
+即刻应用,第12讲 LLM - 位置编码技术：从绝对位置到RoPE、ALiBi，长上下文能力的底层基石,李恒,2026-09-21,https://mp.weixin.qq.com/s/FJyNBfsPf34z-Df9Rqf3WA,即刻应用/2026-09-21_第12讲 LLM - 位置编码技术：从绝对位置到RoPE、ALiBi，长上下文能力的底层基石.md,5449,4
+即刻应用,第13讲 LLM工程 - Decoder-Only架构深度解析：GPT、LLaMA、Qwen的设计哲学,李恒,2026-09-22,https://mp.weixin.qq.com/s/TShUT_uroJ_pUqj5TsNGXg,即刻应用/2026-09-22_第13讲 LLM工程 - Decoder-Only架构深度解析：GPT、LLaMA、Qwen的设计哲学.md,5933,1
+即刻应用,第14讲 LLM工程 - 上下文学习（ICL）与提示工程进阶：从黑盒调参到科学沟通,李恒,2026-09-23,https://mp.weixin.qq.com/s/FkmxWqMjGtup_tsrUwgGAQ,即刻应用/2026-09-23_第14讲 LLM工程 - 上下文学习（ICL）与提示工程进阶：从黑盒调参到科学沟通.md,5006,1
+即刻应用,第16讲 LLM工程 - 混合专家（MoE）架构：稀疏计算革命，用最少算力撬动最大参数量,李恒,2026-09-28,https://mp.weixin.qq.com/s/MUZOJWS0NFORkvdY_lKX9A,即刻应用/2026-09-28_第16讲 LLM工程 - 混合专家（MoE）架构：稀疏计算革命，用最少算力撬动最大参数量.md,9552,5
+即刻应用,第17讲 LLM工程 - 轻量化LLM架构：小模型的高效设计范式，端侧部署的核心路径,李恒,2026-09-29,https://mp.weixin.qq.com/s/EthPH-DpWBYUsRYo7i4mjw,即刻应用/2026-09-29_第17讲 LLM工程 - 轻量化LLM架构：小模型的高效设计范式，端侧部署的核心路径.md,7947,1
+即刻应用,第18讲 LLM优化与算法 - KV Cache技术原理：推理加速的核心机制,李恒,2026-09-30,https://mp.weixin.qq.com/s/gDGQrPCM6QD74unG3niv4A,即刻应用/2026-09-30_第18讲 LLM优化与算法 - KV Cache技术原理：推理加速的核心机制.md,5511,1
+即刻应用,第19讲 LLM优化与算法 - Paged Attention：vLLM背后的内存管理革命,李恒,2026-10-08,https://mp.weixin.qq.com/s/nBYC8CRstaHDAJ_tFjDTBw,即刻应用/2026-10-08_第19讲 LLM优化与算法 - Paged Attention：vLLM背后的内存管理革命.md,4743,0
+即刻应用,第20讲 LLM优化与算法 - Prefix Caching与RadixAttention：前缀复用的KV缓存优化,李恒,2026-10-09,https://mp.weixin.qq.com/s/vaWySBanll8wyW9stqc_YA,即刻应用/2026-10-09_第20讲 LLM优化与算法 - Prefix Caching与RadixAttention：前缀复用的KV缓存优化.md,6724,0
+即刻应用,第21讲  LLM优化与算法 - KV Cache量化技术：从INT8到FP8的压缩方案,李恒,2026-10-10,https://mp.weixin.qq.com/s/TyXLlFUJ18D0moTuZ-dNCg,即刻应用/2026-10-10_第21讲 LLM优化与算法 - KV Cache量化技术：从INT8到FP8的压缩方案.md,6689,5
+即刻应用,第22讲  LLM优化与算法 -  Heavy Hitter与H2O：基于重要性的KV缓存淘汰算法,李恒,2026-10-12,https://mp.weixin.qq.com/s/UBXEEj5GFovkDV5SKR1vvw,即刻应用/2026-10-12_第22讲 LLM优化与算法 - Heavy Hitter与H2O：基于重要性的KV缓存淘汰算法.md,6532,2
+即刻应用,第23讲 LLM优化与算法 -  Sink Attention与StreamLLM：流式长上下文KV方案,李恒,2026-10-13,https://mp.weixin.qq.com/s/SVUcVm-n-aU9R_7dsyqpuA,即刻应用/2026-10-13_第23讲 LLM优化与算法 - Sink Attention与StreamLLM：流式长上下文KV方案.md,6853,2
+即刻应用,第24讲  LLM优化与算法 -  KIVI：非对称2比特量化与KV缓存结构化压缩,李恒,2026-10-14,https://mp.weixin.qq.com/s/-jBaUhRNcLj-jdMe8Zo2LQ,即刻应用/2026-10-14_第24讲 LLM优化与算法 - KIVI：非对称2比特量化与KV缓存结构化压缩.md,4654,0
+即刻应用,第24讲（番外篇）LLM优化与算法 -  Palu：低秩投影与 KV 缓存隐藏维度压缩,李恒,2026-10-15,https://mp.weixin.qq.com/s/m5u2GPC0FAk3FdF1rVQc8g,即刻应用/2026-10-15_第24讲（番外篇）LLM优化与算法 - Palu：低秩投影与 KV 缓存隐藏维度压缩.md,6584,5
+即刻应用,第25讲 LLM优化与算法 - Flash Decoding（FD）：长上下文解码的计算优化,李恒,2026-10-16,https://mp.weixin.qq.com/s/9g-LKRx0gexhsvIpCAj3Iw,即刻应用/2026-10-16_第25讲 LLM优化与算法 - Flash Decoding（FD）：长上下文解码的计算优化.md,6954,4
+即刻应用,第26讲 LLM优化与算法 - MLA（多头潜注意力）：长上下文推理的架构级KV压缩,李恒,2026-10-19,https://mp.weixin.qq.com/s/e-LY1dNPN3yjoZUh8Z2thQ,即刻应用/2026-10-19_第26讲 LLM优化与算法 - MLA（多头潜注意力）：长上下文推理的架构级KV压缩.md,10796,34
+即刻应用,第26讲（番外篇1）LLM优化与算法 - KDA：线性注意力的细粒度遗忘革命,李恒,2026-10-20,https://mp.weixin.qq.com/s/EcftfFmYYDejth5eWpl5iQ,即刻应用/2026-10-20_第26讲（番外篇1）LLM优化与算法 - KDA：线性注意力的细粒度遗忘革命.md,14742,51
+即刻应用,第26讲（番外篇2）LLM优化与算法 - Gated MLA：给潜注意力加一道“输出阀门”,李恒,2026-10-21,https://mp.weixin.qq.com/s/TfifUE_4T7OGv6asGicM4g,即刻应用/2026-10-21_第26讲（番外篇2）LLM优化与算法 - Gated MLA：给潜注意力加一道“输出阀门”.md,7837,14
+即刻应用,第27讲 LLM优化与算法 - MLA-DPA：面向MLA的数据并行注意力,李恒,2026-10-22,https://mp.weixin.qq.com/s/3utuNrhScuAE2hK1MvXSDA,即刻应用/2026-10-22_第27讲 LLM优化与算法 - MLA-DPA：面向MLA的数据并行注意力.md,6412,5
+即刻应用,第28讲 LLM优化与算法 -  长上下文优化全方案：从滑动窗口到NTK缩放,李恒,2026-10-23,https://mp.weixin.qq.com/s/t8ggSKEW3_8c4RQ_hKfpxQ,即刻应用/2026-10-23_第28讲 LLM优化与算法 - 长上下文优化全方案：从滑动窗口到NTK缩放.md,12591,41
+即刻应用,第29讲 LLM优化与算法 - 投机解码：大小模型协作的推理加速范式,李恒,2026-10-26,https://mp.weixin.qq.com/s/Zty_9OlzrnkR_xd5blnyiQ,即刻应用/2026-10-26_第29讲 LLM优化与算法 - 投机解码：大小模型协作的推理加速范式.md,6728,9
+即刻应用,第30讲 LLM优化与算法 - DeepSeek DeepInfer + DSpark：端到端高吞吐推理架构,李恒,2026-10-27,https://mp.weixin.qq.com/s/6FRNiVOxBtudGfuWxvGm_w,即刻应用/2026-10-27_第30讲 LLM优化与算法 - DeepSeek DeepInfer + DSpark：端到端高吞吐推理架构.md,3898,0
+即刻应用,第31讲 LLM优化与算法 - 思维链（CoT）与推理范式演进,李恒,2026-10-28,https://mp.weixin.qq.com/s/ym6uRNzRjSI6ZL3sti7Eww,即刻应用/2026-10-28_第31讲 LLM优化与算法 - 思维链（CoT）与推理范式演进.md,5712,0
+即刻应用,第32讲 LLM优化与算法 - 从CoT到o1：推理时缩放与过程监督,李恒,2026-10-29,https://mp.weixin.qq.com/s/h57umcSXLcgiQohMr1LXdA,即刻应用/2026-10-29_第32讲 LLM优化与算法 - 从CoT到o1：推理时缩放与过程监督.md,5371,4
+即刻应用,第32-x1讲 LLM优化与算法（补1） -  AttnRes：给深度方向装一个“注意力检索器,李恒,2026-10-30,https://mp.weixin.qq.com/s/9Xk65pnBYnyPCK9UzaTPxQ,即刻应用/2026-10-30_第32-x1讲 LLM优化与算法（补1） - AttnRes：给深度方向装一个“注意力检索器.md,5913,7
+即刻应用,第33讲 LLM训练体系 - 大模型数据工程：从数据枯竭到合成数据革命,李恒,2026-11-02,https://mp.weixin.qq.com/s/t8tl8ZGY6np2bs6ZLLNkYQ,即刻应用/2026-11-02_第33讲 LLM训练体系 - 大模型数据工程：从数据枯竭到合成数据革命.md,7005,9
+即刻应用,第35讲 LLM训练体系 - MTP（多令牌预测）：预训练目标的创新范式,李恒,2026-11-04,https://mp.weixin.qq.com/s/69ehjT4CH8fjm1b9QPjjvw,即刻应用/2026-11-04_第35讲 LLM训练体系 - MTP（多令牌预测）：预训练目标的创新范式.md,8085,26
+即刻应用,第36讲 LLM训练体系 - 3D并行：千亿参数模型的分布式训练骨架,李恒,2026-11-05,https://mp.weixin.qq.com/s/bNtoWcSrqSQ0CKtCIfWM2Q,即刻应用/2026-11-05_第36讲 LLM训练体系 - 3D并行：千亿参数模型的分布式训练骨架.md,4403,0
+即刻应用,第37讲 LLM训练体系 - 混合精度训练：FP16、BF16、FP8的精度与算力平衡,李恒,2026-11-06,https://mp.weixin.qq.com/s/QiRlkB8ib3qvjqcYDyxicg,即刻应用/2026-11-06_第37讲 LLM训练体系 - 混合精度训练：FP16、BF16、FP8的精度与算力平衡.md,8364,14
+即刻应用,第38讲 LLM训练体系 - 激活检查点与训练显存优化：用时间换空间的艺术,李恒,2026-11-09,https://mp.weixin.qq.com/s/RyMev4KLAZhUmxi2olziiw,即刻应用/2026-11-09_第38讲 LLM训练体系 - 激活检查点与训练显存优化：用时间换空间的艺术.md,4976,0
+即刻应用,第39讲 LLM训练体系 - 优化器与梯度管理：大模型训练的调优策略,李恒,2026-11-10,https://mp.weixin.qq.com/s/9xtcQt-YCGJ_aPJcLmDVWA,即刻应用/2026-11-10_第39讲 LLM训练体系 - 优化器与梯度管理：大模型训练的调优策略.md,8212,23
+即刻应用,第40讲 LLM训练体系 - 人类对齐技术：从SFT、RLHF到DPO、ORPO,李恒,2026-11-11,https://mp.weixin.qq.com/s/WB8oaRfIbO9NaOxcM2YmnQ,即刻应用/2026-11-11_第40讲 LLM训练体系 - 人类对齐技术：从SFT、RLHF到DPO、ORPO.md,6162,7
+即刻应用,第15讲 LLM工程 - Encoder-Decoder与双向架构：BERT、T5、GLM的技术路线与取舍,李恒,2026-09-24,https://mp.weixin.qq.com/s/4eeOhiGsFF4OKkj_JmxTgA,即刻应用/2026-09-24_第15讲 LLM工程 - Encoder-Decoder与双向架构：BERT、T5、GLM的技术路线与取舍.md,4746,0
+即刻应用,第41讲 LLM训练体系 - 知识蒸馏：从暗知识到大模型能力迁移,李恒,2026-11-12,https://mp.weixin.qq.com/s/3VyGtLxG8bZt-f3XcEj4hQ,即刻应用/2026-11-12_第41讲 LLM训练体系 - 知识蒸馏：从暗知识到大模型能力迁移.md,8936,13
+即刻应用,第43讲 AI Infra技术 - AI算力芯片架构对比：GPU、TPU与AI加速芯片,李恒,2026-11-16,https://mp.weixin.qq.com/s/fzyUNlUCt4mGJ_5lXEp8jQ,即刻应用/2026-11-16_第43讲 AI Infra技术 - AI算力芯片架构对比：GPU、TPU与AI加速芯片.md,6859,3
+即刻应用,第44讲 AI Infra技术 - CXL互连技术：突破内存墙的下一代标准,李恒,2026-11-17,https://mp.weixin.qq.com/s/BiT0QSIPoXCwMU7QEoaH0Q,即刻应用/2026-11-17_第44讲 AI Infra技术 - CXL互连技术：突破内存墙的下一代标准.md,5642,0
+即刻应用,第45讲 AI Infra技术 - CXL-PNM：近存处理与存算融合架构,李恒,2026-11-18,https://mp.weixin.qq.com/s/x6ZvO_v85mczF_R3l_81oA,即刻应用/2026-11-18_第45讲 AI Infra技术 - CXL-PNM：近存处理与存算融合架构.md,5580,3
+即刻应用,第46讲 AI Infra技术 - KV Cache驱动的存储架构演进,李恒,2026-11-19,https://mp.weixin.qq.com/s/sxb1P9sU9LUPN_jYY-HuHQ,即刻应用/2026-11-19_第46讲 AI Infra技术 - KV Cache驱动的存储架构演进.md,6675,8
+即刻应用,第47讲 AI Infra技术 - 大模型存储与网络：训练集群的IO瓶颈解决方案,李恒,2026-11-20,https://mp.weixin.qq.com/s/DwA7mNNPojTDAMYI029_mw,即刻应用/2026-11-20_第47讲 AI Infra技术 - 大模型存储与网络：训练集群的IO瓶颈解决方案.md,4460,1
+即刻应用,第48讲 AI Infra技术 - vLLM深度解析：核心架构与生态全景,李恒,2026-11-23,https://mp.weixin.qq.com/s/jqq32dw1edQyNtXTUKSASQ,即刻应用/2026-11-23_第48讲 AI Infra技术 - vLLM深度解析：核心架构与生态全景.md,6191,1
+即刻应用,第49讲 AI Infra技术 - SGLang深度解析：RadixAttention与高效调度,李恒,2026-11-24,https://mp.weixin.qq.com/s/DrKn94noztU6kAnHH93Zzw,即刻应用/2026-11-24_第49讲 AI Infra技术 - SGLang深度解析：RadixAttention与高效调度.md,5266,1
+即刻应用,第50讲 AI Infra技术 - TensorRT-LLM深度解析：全栈推理优化引擎,李恒,2026-11-25,https://mp.weixin.qq.com/s/PnYh0e7Wi7BbtpEt4XZBRQ,即刻应用/2026-11-25_第50讲 AI Infra技术 - TensorRT-LLM深度解析：全栈推理优化引擎.md,4879,1
+即刻应用,第51讲 AI Infra技术 - 云原生AI架构：容器化与大模型服务化部署,李恒,2026-11-26,https://mp.weixin.qq.com/s/J5SKjCWvZAFcE4J6GW0Opw,即刻应用/2026-11-26_第51讲 AI Infra技术 - 云原生AI架构：容器化与大模型服务化部署.md,4884,2
+即刻应用,第42讲 LLM训练体系 - LoRA 与 QLoRA：参数高效微调技术,李恒,2026-11-13,https://mp.weixin.qq.com/s/sgU7DyAH1qy0NXifiOQ9Zg,即刻应用/2026-11-13_第42讲 LLM训练体系 - LoRA 与 QLoRA：参数高效微调技术.md,11802,38
+即刻应用,第34讲 LLM训练体系 - 预训练全流程：大模型从0到1的第一步,李恒,2026-11-03,https://mp.weixin.qq.com/s/YD8fqi8AZOKtn-oeHDeRmA,即刻应用/2026-11-03_第34讲 LLM训练体系 - 预训练全流程：大模型从0到1的第一步.md,4547,2
