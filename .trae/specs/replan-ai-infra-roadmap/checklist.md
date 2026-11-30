@@ -1,0 +1,25 @@
+- [x] 文档开头明确目标岗位为「AI Infra 工程师（云原生 K8s 平台方向）」，周期为 20 周
+- [x] 文档开头给出每周时间预算与 3 条可量化的「面试就绪」验收标准
+- [x] 记录 day01–day10 已完成内容及代码目录，并说明其在前置基础中的定位
+- [x] 提供「基础知识补强」章节，覆盖数学最小集、PyTorch 最小集、GPU 与性能、训练基础、常见坑
+- [x] 基础知识补强含 5 题入门自测与过关线（答不出 3 题以上则按顺序补）
+- [x] 基础补强排期对齐：数学 W1 前、PyTorch W1、GPU/性能 W4 前、训练基础 W9 前
+- [x] 提供与 `docs/学习计划/` 四份文档的映射表，声明根文件为唯一主计划、`docs/` 只读
+- [x] 提供 8 个能力域的能力矩阵，包含 JD 关键词、对应周次、面试追问点
+- [x] 20 周路线完整连续（W1–W20，5 阶段 × 4 周），无断档
+- [x] 每周均包含「阅读章节 / 动手任务 / 交付物 / 验收标准」四要素
+- [x] S1 覆盖 Linux 性能分析、网络排障、cgroup、Docker、K8s 核心对象与 Pod 创建流程
+- [x] S2 覆盖 Scheduler Framework、Controller/Informer、kubebuilder Operator、多租户、Helm/ArgoCD、Terraform
+- [x] S3 覆盖 GPU 基础、Device Plugin、GPU Operator、MIG/MPS/time-slicing、拓扑感知调度、Volcano/Kueue、dcgm-exporter
+- [x] S4 覆盖 vLLM/SGLang 部署压测、量化、推理网关、可观测、FinOps、SRE 故障复盘
+- [x] S5 覆盖题库背诵、系统设计默写、项目打磨、简历定稿、模拟面试
+- [x] 提供 3 个简历级项目（GPUJob Operator、LLM 推理平台、AI 研发云交付），每个含验收指标与可复现要求
+- [x] 面试题库不少于 30 道，原 14 道保留，新增题覆盖 Linux/K8s/调度/GPU/平台设计/SRE
+- [x] 每日打卡覆盖 W1–W20，已完成项与 day01–day10 一致且不重复出现在主线任务中
+- [x] 每日打卡包含基础补强任务（数学 / PyTorch / GPU 指标 / 训练基础）
+- [x] 标注需要租用云 GPU 的天数/任务，符合「本地无 GPU」的约束
+- [x] 简历话术以 AI Infra 为主线，Go 应用与 RAG/Agent 作为组合叙事
+- [x] 提供新旧内容映射表，原第一~七部分内容去向明确，无信息丢失
+- [x] 明确说明 `docs/` 只读引用、day01–day10 代码不做改动
+- [x] 全文周数、章节编号、目录锚点、表格语法一致且可用
+- [x] 文档为单文件 `学习清单.md`，自包含可独立阅读
