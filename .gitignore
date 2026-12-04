@@ -1,2 +1,13 @@
+# Python 虚拟环境与缓存
+.venv/
+__pycache__/
+*.pyc
+
+# 克隆的上游仓库（DeepInfer 自带 .git，不纳入本仓库）
+DeepInfer/
+
+# 编辑器/系统
+.history/
 .DS_Store
 docs/**/.DS_Store
+Thumbs.db
