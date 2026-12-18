@@ -56,3 +56,19 @@
 即刻应用,第51讲 AI Infra技术 - 云原生AI架构：容器化与大模型服务化部署,李恒,2026-11-26,https://mp.weixin.qq.com/s/J5SKjCWvZAFcE4J6GW0Opw,即刻应用/2026-11-26_第51讲 AI Infra技术 - 云原生AI架构：容器化与大模型服务化部署.md,4884,2
 即刻应用,第42讲 LLM训练体系 - LoRA 与 QLoRA：参数高效微调技术,李恒,2026-11-13,https://mp.weixin.qq.com/s/sgU7DyAH1qy0NXifiOQ9Zg,即刻应用/2026-11-13_第42讲 LLM训练体系 - LoRA 与 QLoRA：参数高效微调技术.md,11802,38
 即刻应用,第34讲 LLM训练体系 - 预训练全流程：大模型从0到1的第一步,李恒,2026-11-03,https://mp.weixin.qq.com/s/YD8fqi8AZOKtn-oeHDeRmA,即刻应用/2026-11-03_第34讲 LLM训练体系 - 预训练全流程：大模型从0到1的第一步.md,4547,2
+即刻应用,第52讲 AI Infra技术 - AI Infra发展趋势：下一代算力架构展望,李恒,2026-11-27,https://mp.weixin.qq.com/s/pO4PxR4EsBF1BBKnP9aXwA,公众号文章/01_第52讲 AI Infra技术 - AI Infra发展趋势：下一代算力架构展望.md,4443,0
+即刻应用,第53讲 多模态大模型全景：架构分类与演进路径,李恒,2026-11-30,https://mp.weixin.qq.com/s/njEe_IACi3czlRURRlqfKg,公众号文章/02_第53讲 多模态大模型全景：架构分类与演进路径.md,4583,0
+即刻应用,第54讲 AI多模态 - 视觉表征学习：从ViT、CLIP到SigLIP,李恒,2026-12-01,https://mp.weixin.qq.com/s/cB5dM2oKSu5VQYbsnle_dQ,公众号文章/03_第54讲 AI多模态 - 视觉表征学习：从ViT、CLIP到SigLIP.md,6022,54
+即刻应用,第55讲 AI多模态 - 多模态对齐技术：模态融合的核心原理,李恒,2026-12-02,https://mp.weixin.qq.com/s/Y-tqXNaFVtPN_0iXidcJIw,公众号文章/04_第55讲 AI多模态 - 多模态对齐技术：模态融合的核心原理.md,4601,5
+即刻应用,第56讲 AI多模态 - 生成模型的前世今生：VAE与GAN的技术回顾及局限,李恒,2026-12-03,https://mp.weixin.qq.com/s/pp5fxpdRVMW2NNkI4m4vbw,公众号文章/05_第56讲 AI多模态 - 生成模型的前世今生：VAE与GAN的技术回顾及局限.md,4436,39
+即刻应用,第57讲 AI多模态 - 扩散模型基础：文生图的核心算法,李恒,2026-12-04,https://mp.weixin.qq.com/s/XlzXrP3IOsJAByMN2e5Q1w,公众号文章/06_第57讲 AI多模态 - 扩散模型基础：文生图的核心算法.md,4581,67
+即刻应用,第58讲 AI多模态 - 扩散模型深度解析：从数学原理到工程优化,李恒,2026-12-07,https://mp.weixin.qq.com/s/jcxz5IwFHojJ2uGY0NtdGA,公众号文章/07_第58讲 AI多模态 - 扩散模型深度解析：从数学原理到工程优化.md,4619,28
+即刻应用,第59讲 AI多模态 - 文生视频技术演进：时空建模的原理与突破,李恒,2026-12-08,https://mp.weixin.qq.com/s/WrEJxtRwx8Lpcl8bD6wnjA,公众号文章/08_第59讲 AI多模态 - 文生视频技术演进：时空建模的原理与突破.md,5217,2
+即刻应用,第60讲 AI多模态 - 主流多模态模型架构对比：四种路线，从GPT-4V到Qwen3-VL,李恒,2026-12-09,https://mp.weixin.qq.com/s/j9RnctOudxrsKxz0Ke36EA,公众号文章/09_第60讲 AI多模态 - 主流多模态模型架构对比：四种路线，从GPT-4V到Qwen3-VL.md,5197,0
+即刻应用,第61讲 AI多模态 - 语音与多模态：端到端语音大模型技术,李恒,2026-12-10,https://mp.weixin.qq.com/s/K9UulkREkohSCnT770vFwg,公众号文章/10_第61讲 AI多模态 - 语音与多模态：端到端语音大模型技术.md,5981,2
+即刻应用,第62讲 大模型量化技术：压缩与加速的平衡艺术,李恒,2026-12-11,https://mp.weixin.qq.com/s/fTBi17U_sjskc0bGeYGc-Q,公众号文章/11_第62讲 大模型量化技术：压缩与加速的平衡艺术.md,6110,11
+即刻应用,第63讲 大模型安全与越狱防御：对齐后的最后一道防线,李恒,2026-12-14,https://mp.weixin.qq.com/s/T2IpOLiWP3Utt38XYIQPqQ,公众号文章/12_第63讲 大模型安全与越狱防御：对齐后的最后一道防线.md,5810,1
+即刻应用,第64讲 大模型评估体系：从静态基准到 AI 裁判（LLM-as-a-Judge）,李恒,2026-12-15,https://mp.weixin.qq.com/s/SGFr1LcYrlTqTqSbLpg2wg,公众号文章/13_第64讲 大模型评估体系：从静态基准到 AI 裁判（LLM-as-a-Judge）.md,5331,8
+即刻应用,第65讲 RAG 检索增强生成：架构原理与工程实践,李恒,2026-12-16,https://mp.weixin.qq.com/s/rqyciNgJNXr8LMQwZdfFlg,公众号文章/14_第65讲 RAG 检索增强生成：架构原理与工程实践.md,6083,2
+即刻应用,第66讲 LLM提示工程工程化：从手写提示到可管理资产,李恒,2026-12-17,https://mp.weixin.qq.com/s/RdLHg_qNHI5RbttVk-jNrA,公众号文章/15_第66讲 LLM提示工程工程化：从手写提示到可管理资产.md,6097,0
+即刻应用,第67讲 MCP：Agent 工具接入标准化,李恒,2026-12-18,https://mp.weixin.qq.com/s/XhGWbQE1NIo_48i2__YBsA,公众号文章/16_第67讲 MCP：Agent 工具接入标准化.md,6271,0
